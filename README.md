@@ -5,8 +5,8 @@
 <p align="center">在桌面查看 AutoDL 实例和 GPU 余量，有空卡时收到提醒。</p>
 
 <p align="center">
-  <a href="https://github.com/zhuhaoxiang1/AutoDL-Monitor/releases/download/v1.4.0/AutoDL-Monitor-1.4.0-mac-universal.dmg"><img src="https://img.shields.io/badge/macOS-下载%20DMG-21835A?style=for-the-badge&logo=apple&logoColor=white" alt="下载 Mac 版"></a>
-  <a href="https://github.com/zhuhaoxiang1/AutoDL-Monitor/releases/download/v1.4.0/AutoDL-Monitor-1.4.0-win-x64.exe"><img src="https://img.shields.io/badge/Windows-下载%20EXE-0969DA?style=for-the-badge&logo=windows&logoColor=white" alt="下载 Windows 版"></a>
+  <a href="https://github.com/zhuhaoxiang1/AutoDL-Monitor/releases/download/v1.5.0/AutoDL-Monitor-1.5.0-mac-universal.dmg"><img src="https://img.shields.io/badge/macOS-下载%20DMG-21835A?style=for-the-badge&logo=apple&logoColor=white" alt="下载 Mac 版"></a>
+  <a href="https://github.com/zhuhaoxiang1/AutoDL-Monitor/releases/download/v1.5.0/AutoDL-Monitor-1.5.0-win-x64.exe"><img src="https://img.shields.io/badge/Windows-下载%20EXE-0969DA?style=for-the-badge&logo=windows&logoColor=white" alt="下载 Windows 版"></a>
 </p>
 
 <p align="center"><a href="#mac-guide">Mac 操作指南</a>　·　<a href="#win-guide">Windows 操作指南</a>　·　<a href="#faq">常见问题</a></p>
@@ -15,14 +15,14 @@
 
 | 你的电脑 | 推荐下载 | 其他格式 |
 | --- | --- | --- |
-| macOS 15 及以上 · Apple 芯片或 Intel | [**下载 Mac 版 DMG**](https://github.com/zhuhaoxiang1/AutoDL-Monitor/releases/download/v1.4.0/AutoDL-Monitor-1.4.0-mac-universal.dmg) | [ZIP 压缩包](https://github.com/zhuhaoxiang1/AutoDL-Monitor/releases/download/v1.4.0/AutoDL-Monitor-1.4.0-mac-universal.zip) |
-| Windows 10 / 11 · x64 | [**下载 Windows 安装包 EXE**](https://github.com/zhuhaoxiang1/AutoDL-Monitor/releases/download/v1.4.0/AutoDL-Monitor-1.4.0-win-x64.exe) | [免安装 ZIP](https://github.com/zhuhaoxiang1/AutoDL-Monitor/releases/download/v1.4.0/AutoDL-Monitor-1.4.0-win-x64-portable.zip) |
+| macOS 15 及以上 · Apple 芯片或 Intel | [**下载 Mac 版 DMG**](https://github.com/zhuhaoxiang1/AutoDL-Monitor/releases/download/v1.5.0/AutoDL-Monitor-1.5.0-mac-universal.dmg) | [ZIP 压缩包](https://github.com/zhuhaoxiang1/AutoDL-Monitor/releases/download/v1.5.0/AutoDL-Monitor-1.5.0-mac-universal.zip) |
+| Windows 10 / 11 · x64 | [**下载 Windows 安装包 EXE**](https://github.com/zhuhaoxiang1/AutoDL-Monitor/releases/download/v1.5.0/AutoDL-Monitor-1.5.0-win-x64.exe) | [免安装 ZIP](https://github.com/zhuhaoxiang1/AutoDL-Monitor/releases/download/v1.5.0/AutoDL-Monitor-1.5.0-win-x64-portable.zip) |
 
 **Mac** 打开 DMG，把「AutoDL监控器」拖到「应用程序」文件夹。
 
 **Windows** 运行 EXE 安装。使用免安装版时，请先解压整个 ZIP，再打开 `win-unpacked` 文件夹中的 `AutoDL监控器.exe`。
 
-[查看 SHA-256 校验值](https://github.com/zhuhaoxiang1/AutoDL-Monitor/releases/download/v1.4.0/SHA256SUMS.txt) · Mac 版使用本地签名，未经 Apple 公证。Windows 版没有发布者签名。首次打开时系统可能提示安全警告。
+[查看 SHA-256 校验值](https://github.com/zhuhaoxiang1/AutoDL-Monitor/releases/download/v1.5.0/SHA256SUMS.txt) · Mac 版使用本地签名，未经 Apple 公证。Windows 版没有发布者签名。首次打开时系统可能提示安全警告。
 
 本仓库提供应用下载和图文指南。GitHub 自动生成的 **Source code** 压缩包只包含本仓库的文档和图片。请按上表选择应用文件。
 
@@ -30,10 +30,10 @@
 
 ## 第一次使用
 
-想在有卡时收到提醒？**登录 → 选择目标实例 → 确认自动开机已关闭 → 发送测试通知**。保持客户端运行，等目标主机出现符合要求的空卡即可。Mac 用户还可以给整个区域的某个型号订阅提醒。
+想在有卡时收到提醒？**登录 → 选择目标实例 → 确认自动开机已关闭 → 发送测试通知**。保持客户端运行，等目标主机出现符合要求的空卡即可。两端都可以给整个区域的某个型号订阅提醒。
 
 > [!IMPORTANT]
-> **开机、无卡开机、克隆和创建都可能产生费用。** 只想收提醒时，请关闭菜单栏或托盘里的「自动开机」。Mac 用户还要检查各区域的「克隆」「创建」规则，这两种任务单独控制。关闭窗口不会停止后台监控，也不会关停云端实例。
+> **开机、无卡开机、克隆和创建都可能产生费用。** 只想收提醒时，请关闭菜单栏或托盘里的「自动开机」。还要检查各区域的「克隆」「创建」规则，这两种任务单独控制。关闭窗口不会停止后台监控，也不会关停云端实例。
 
 下图均从本地客户端的演示界面截取。账号、余额、实例和库存为示例数据。点击图片可查看大图。
 
@@ -89,7 +89,7 @@
 
 在监控台选好区域，向下滚到 **本区空闲显卡**。这个表列出普通资源池的型号，包括当前空卡为 0 的型号。
 
-![北京 B 区库存，RTX 4090 合计空闲 4 张，单机最多 2 张；H800 暂无空卡](docs/images/mac-stock.png)
+![北京 B 区库存，RTX 4090 合计空闲 4 张，单机最多 2 张。H800 暂无空卡](docs/images/mac-stock.png)
 
 **示例：等一台有 4 张 RTX 4090 的机器。** 图中这一型号的「空闲卡」为 4，「台数」为 3，「单机最多」为 2。4 张卡分布在三台机器上，还没有一台满足 4 卡要求。
 
@@ -126,7 +126,7 @@
 
 <p align="center"><img src="docs/images/mac-panel.png" width="370" alt="Mac 菜单栏快捷面板，绿色自动开机开关处于开启状态"></p>
 
-- **切换监控目标** 下方的实例名用于切换目标；**自动开机** 会在满足条件时尝试开机。
+- **切换监控目标** 下方的实例名用于切换目标。**自动开机** 会在满足条件时尝试开机。
 - **立即开机 / 无卡开机** 立即请求启动。**刷新** 重新读取状态，**控制台** 打开 AutoDL 网站。
 - **打开监控台** 回到主窗口。右下角 **电源图标** 退出本地客户端，正在运行的云端实例仍需单独关机。
 
@@ -144,50 +144,65 @@
 
 ## Windows 操作指南
 
-以下截图来自 Windows 版所用的 Electron 前端，在 Mac 上以演示模式渲染。系统托盘、登录窗口和通知样式以 Windows 为准。此版本暂未提供 Mac 版的多账号、Pro 管理、区域订阅、自动克隆和自动创建。
+以下截图来自 Windows 版打包后的 Electron 界面，使用 Mac 上的离线演示数据。系统标题栏、通知、登录窗口和托盘位置以 Windows 为准。
 
-### 1. 连接 AutoDL
+### 1. 登录与添加账号
 
-点 **浏览器授权（推荐）**，在打开的 AutoDL 登录窗口完成验证。已有 Token 的用户可展开 **手动填写 AutoDL Token**，在本机完成连接。
+点 **浏览器授权（推荐）**，在应用打开的 AutoDL 登录窗口完成验证。已有 Token 时，也可展开 **手动填写 AutoDL Token**。
 
-![Windows 客户端登录页中的浏览器授权和手动填写入口](docs/images/win-login.png)
+![Windows 登录页的浏览器授权和手动填写入口](docs/images/win-login.png)
 
-### 2. 选择要监控的机器
+登录后进入 **设置 → 账号**，点 **＋ 添加账号** 或 **Token 登录** 连接第二个账号。点账号名旁的铅笔改名。点左下角账号名切换查看，其他账号仍在监控。**删除** 会移除这个账号在本机的登录记录，请先检查已启用的任务。
 
-在 **监控台 → 监控目标** 右侧点实例名下拉框。左侧圆环显示所选主机的空卡，下面的 **本区空闲显卡** 显示当前资源池中各型号的可租余量。
+![Windows 设置中的账号、添加账号和助手联动按钮](docs/images/win-account.png)
 
-![Windows 监控台上的目标选择器、空卡圆环和库存表](docs/images/win-dashboard.png)
+### 2. 选择目标与操作实例
 
-- **管理实例** 打开实例列表。**暂停监控 / 恢复监控** 控制后台轮询。右上角 **↻** 立即刷新。
-- 图中 RTX 4090 在目标主机上有 **2** 张空卡，整个资源池有 **5** 张。原实例能否开机看目标主机，找多卡机器看「单机最多」。
+打开 **监控台**，点标题旁边的大号实例名，或点下方实例行左侧的名称。图中 `rtx4090-lab` 所在主机有 **2/8** 张空卡，北京 B 区的普通资源池共有 **4** 张 RTX 4090 空闲。开原实例要看目标主机。
 
-### 3. 开关机与连接
+![Windows 监控台的目标实例、区域、开关机、型号通知和库存明细](docs/images/win-dashboard.png)
 
-左侧点 **我的实例**。先找到对应名称和主机，再操作同一行的按钮。
-
-![Windows 我的实例页面，显示当前目标、设为目标、开机、关机和连接按钮](docs/images/win-instances.png)
-
-| 按钮 | 用途 |
+| 按钮 | 怎样用 |
 | --- | --- |
-| 设为目标 | 将这台实例设为监控对象，确认它出现「当前目标」标签。 |
-| 开机 / 关机 | 启动或停止对应实例。自动开机开启时，手动关机后仍可能再次启动。 |
-| 复制 SSH | 复制 SSH 连接命令，在终端中粘贴使用。 |
-| Jupyter | 在浏览器中打开实例的 Jupyter。连接信息就绪后才会显示相应入口。 |
-| 控制台 | 打开 AutoDL 实例管理页面。 |
+| 暂停监控 / 恢复监控 | 控制后台检查与提醒。暂停不会关机。右上角 ↻ 可以手动刷新。 |
+| 区域名 / ＋ 其他区 | 浏览其他区域，顶部监控目标保持不变。点「回到监控目标所在区」返回。 |
+| 无卡 | 请求以无 GPU 模式开机，适合传文件、改环境。启动后检查是否显示「无卡运行」。 |
+| ▶ 开机 / ■ 关机 | 启动或关闭同一行的实例。关机前保存任务，并核对自动开机开关。 |
+| 复制 SSH / Jupyter | 复制连接命令或打开 Jupyter。运行中的实例提供连接信息后才会显示。 |
+| 配置免密 | 请核对主机指纹。确认后客户端会将专用公钥写入实例，并验证免密登录。 |
 
-### 4. 调整提醒与后台运行
+可选的 **设置 → 账号 → 开启联动** 会维护本机 SSH 别名，在 Codex 的 `AGENTS.md` 和 Claude Code 的 `CLAUDE.md` 中更新实例状态。请先确认需要此功能再开启。
 
-进入 **设置**，选择 **1 秒 / 3 秒 / 5 秒**，默认 3 秒。修改 **余额提醒阈值** 后点 **保存**，再点 **发送测试通知** 检查系统通知。
+### 3. 订阅空卡、克隆与创建
 
-![Windows 设置中的检查频率、余额提醒、测试通知和退出登录](docs/images/win-settings.png)
+1. 在 **本区空闲显卡** 点型号左侧的 **▸** 查看可租主机。点最右边的 **铃铛** 订阅，再点取消。显示「暂无空卡」的型号也能订阅。
+2. 在 **普通资源池通知** 里选择最低卡数。例如，设成 **≥4 卡** 时，至少有一台机器同时空出 4 张才提醒。只想收到通知时，到这里就可以了。
+3. 想复制环境时，先选择已关机的 **克隆源**，再点对应规则的 **克隆**。想用镜像新建实例时点 **创建**，检查镜像、卡数、磁盘扩容和计费方式。
+4. 确认后，符合条件时会自动付费下单。点 **停止任务** 取消等待。同一个克隆源的多个候选只克隆一台，不同的创建规则可分别下单。订单结果未知时，先在 AutoDL 核对，再点 **已核对**。
 
-- **自动开机** 在任务栏右下角的系统托盘中。找不到图标时先展开隐藏图标，右键应用图标即可查看开关。只收提醒时保持关闭。
-- 关闭主窗口后，客户端会留在托盘。要彻底停止本地监控，请右键托盘图标并选择 **退出AutoDL监控器**。
-- **退出 AutoDL 登录** 用于断开本机账号。云端运行中的实例不会随之关机。
+![Windows 西北 B 区的独立 Pro 实例、手动克隆和添加型号入口](docs/images/win-pro.png)
 
-### 5. 查看消费
+**Pro 资源池** 按数据中心统计，与普通资源池分开。点 **＋ 添加 Pro 型号** 设置 Pro 通知和自动任务。点已关机 Pro 实例旁的 **克隆 Pro…** 可选择规格并手动克隆。请核对内存、系统盘与价格，资源池空卡总数不能保证一定能开机。
 
-打开 **账单**，查看今日、近 7 天和本月消费。点 **14 天 / 30 天** 切换图表，点 **完整账单** 到 AutoDL 核对明细。
+### 4. 调整提醒与字号
+
+进入 **设置 → 提醒**，选择 **1 秒 / 3 秒 / 5 秒**，默认 3 秒。点 **发送测试** 检查系统通知。可选预设余额阈值，或输入自定义金额再点 **保存**。进入 **设置 → 外观** 调整字号。
+
+![Windows 提醒设置中的检查频率、余额提醒和测试通知](docs/images/win-settings.png)
+
+### 5. 在任务栏托盘控制自动开机
+
+单击任务栏右下角的应用图标打开快捷面板。找不到时展开隐藏图标。**图中自动开机已开启**，只想收到通知时请把它关掉。
+
+<p align="center"><img src="docs/images/win-panel.png" width="370" alt="Windows 托盘面板中的监控目标、自动开机、无卡和开机按钮"></p>
+
+- **切换监控目标** 会改变自动开机作用的实例。请先核对账号、目标和开关。
+- **打开监控台** 返回主窗口。**控制台** 打开 AutoDL 网站。
+- 关闭主窗口后，应用仍在托盘运行。点 **退出** 可停止本地监控，云端运行中的实例需单独关机。
+
+### 6. 查看消费
+
+打开 **账单**，查看今日、近 7 天和本月消费。点 **14 天 / 30 天** 切换图表，指向柱子查看当天金额，点 **完整账单** 到 AutoDL 核对明细。
 
 ![Windows 账单页面的消费汇总、账户余额和每日消费](docs/images/win-billing.png)
 
@@ -197,15 +212,15 @@
 
 **为什么收不到提醒？**
 
-先检查监控目标和暂停状态，确认应用仍在菜单栏或托盘运行。发送测试通知，检查系统通知权限和专注模式。Mac 区域提醒还要核对资源池、型号及卡数阈值。
+先检查监控目标和暂停状态，确认应用仍在菜单栏或托盘运行。发送测试通知，检查系统通知权限和专注模式。区域提醒还要核对资源池、型号及卡数阈值。
 
 **没有空卡也能订阅吗？**
 
-Mac 普通资源池可以。找到「暂无空卡」对应的型号，点击铃铛，再确认它出现在上方通知规则中。Windows 版可以查看零库存型号，提醒针对选中的实例。
+两端都可以。在普通资源池找到「暂无空卡」的型号，点击铃铛，再确认它出现在上方通知规则中。
 
 **下载哪个文件？**
 
-Mac 选 DMG，Windows 选 EXE。Windows 免安装版要解压整个 ZIP，不能只复制 EXE。Apple 芯片 Mac 已验证主要界面；Intel Mac 和 Windows 尚未完成真机验证。
+Mac 选 DMG，Windows 选 EXE。Windows 免安装版要解压整个 ZIP，不能只复制 EXE。Apple 芯片 Mac 已验证主要界面。Intel Mac 和 Windows 尚未完成真机验证。
 
 **遇到问题怎么反馈？**
 
