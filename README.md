@@ -5,8 +5,8 @@
 <p align="center">在桌面查看 AutoDL 实例和 GPU 余量，有空卡时收到提醒。</p>
 
 <p align="center">
-  <a href="https://github.com/zhuhaoxiang1/AutoDL-Monitor/releases/download/v1.5.0/AutoDL-Monitor-1.5.0-mac-universal.dmg"><img src="https://img.shields.io/badge/macOS-下载%20DMG-21835A?style=for-the-badge&logo=apple&logoColor=white" alt="下载 Mac 版"></a>
-  <a href="https://github.com/zhuhaoxiang1/AutoDL-Monitor/releases/download/v1.5.0/AutoDL-Monitor-1.5.0-win-x64.exe"><img src="https://img.shields.io/badge/Windows-下载%20EXE-0969DA?style=for-the-badge&logo=windows&logoColor=white" alt="下载 Windows 版"></a>
+  <a href="https://github.com/zhuhaoxiang1/AutoDL-Monitor/releases/download/v1.5.1/AutoDL-Monitor-1.5.1-mac-universal.dmg"><img src="https://img.shields.io/badge/macOS-下载%20DMG-21835A?style=for-the-badge&logo=apple&logoColor=white" alt="下载 Mac 版"></a>
+  <a href="https://github.com/zhuhaoxiang1/AutoDL-Monitor/releases/download/v1.5.1/AutoDL-Monitor-1.5.1-win-x64.exe"><img src="https://img.shields.io/badge/Windows-下载%20EXE-0969DA?style=for-the-badge&logo=windows&logoColor=white" alt="下载 Windows 版"></a>
 </p>
 
 <p align="center"><a href="#mac-guide">Mac 操作指南</a>　·　<a href="#win-guide">Windows 操作指南</a>　·　<a href="#faq">常见问题</a></p>
@@ -15,16 +15,16 @@
 
 | 你的电脑 | 推荐下载 | 其他格式 |
 | --- | --- | --- |
-| macOS 15 及以上 · Apple 芯片或 Intel | [**下载 Mac 版 DMG**](https://github.com/zhuhaoxiang1/AutoDL-Monitor/releases/download/v1.5.0/AutoDL-Monitor-1.5.0-mac-universal.dmg) | [ZIP 压缩包](https://github.com/zhuhaoxiang1/AutoDL-Monitor/releases/download/v1.5.0/AutoDL-Monitor-1.5.0-mac-universal.zip) |
-| Windows 10 / 11 · x64 | [**下载 Windows 安装包 EXE**](https://github.com/zhuhaoxiang1/AutoDL-Monitor/releases/download/v1.5.0/AutoDL-Monitor-1.5.0-win-x64.exe) | [免安装 ZIP](https://github.com/zhuhaoxiang1/AutoDL-Monitor/releases/download/v1.5.0/AutoDL-Monitor-1.5.0-win-x64-portable.zip) |
+| macOS 15 及以上 · Apple 芯片或 Intel | [**下载 Mac 版 DMG**](https://github.com/zhuhaoxiang1/AutoDL-Monitor/releases/download/v1.5.1/AutoDL-Monitor-1.5.1-mac-universal.dmg) | [ZIP 压缩包](https://github.com/zhuhaoxiang1/AutoDL-Monitor/releases/download/v1.5.1/AutoDL-Monitor-1.5.1-mac-universal.zip) |
+| Windows 10 / 11 · x64 | [**下载 Windows 安装包 EXE**](https://github.com/zhuhaoxiang1/AutoDL-Monitor/releases/download/v1.5.1/AutoDL-Monitor-1.5.1-win-x64.exe) | [免安装 ZIP](https://github.com/zhuhaoxiang1/AutoDL-Monitor/releases/download/v1.5.1/AutoDL-Monitor-1.5.1-win-x64-portable.zip) |
 
 **Mac** 打开 DMG，把「AutoDL监控器」拖到「应用程序」文件夹。
 
 **Windows** 运行 EXE 安装。使用免安装版时，请先解压整个 ZIP，再打开 `win-unpacked` 文件夹中的 `AutoDL监控器.exe`。
 
-[查看 SHA-256 校验值](https://github.com/zhuhaoxiang1/AutoDL-Monitor/releases/download/v1.5.0/SHA256SUMS.txt) · Mac 版使用本地签名，未经 Apple 公证。Windows 版没有发布者签名。首次打开时系统可能提示安全警告。
+[查看 SHA-256 校验值](https://github.com/zhuhaoxiang1/AutoDL-Monitor/releases/download/v1.5.1/SHA256SUMS.txt) · Mac 版使用本地签名，未经 Apple 公证。Windows 版没有发布者签名。首次打开时系统可能提示安全警告。
 
-本仓库提供应用下载和图文指南。GitHub 自动生成的 **Source code** 压缩包只包含本仓库的文档和图片。请按上表选择应用文件。
+本项目采用 [MIT 许可证](LICENSE) 开源。直接使用请选择上表中的安装包。开发者请查看[源码与构建](#源码与构建)。
 
 [全部版本](https://github.com/zhuhaoxiang1/AutoDL-Monitor/releases) · [反馈问题](https://github.com/zhuhaoxiang1/AutoDL-Monitor/issues)
 
@@ -154,7 +154,7 @@
 
 登录后进入 **设置 → 账号**，点 **＋ 添加账号** 或 **Token 登录** 连接第二个账号。点账号名旁的铅笔改名。点左下角账号名切换查看，其他账号仍在监控。**删除** 会移除这个账号在本机的登录记录，请先检查已启用的任务。
 
-![Windows 设置中的账号、添加账号和助手联动按钮](docs/images/win-account.png)
+![Windows 设置中的账号列表、添加账号和 Token 登录按钮](docs/images/win-account.png)
 
 ### 2. 选择目标与操作实例
 
@@ -168,10 +168,7 @@
 | 区域名 / ＋ 其他区 | 浏览其他区域，顶部监控目标保持不变。点「回到监控目标所在区」返回。 |
 | 无卡 | 请求以无 GPU 模式开机，适合传文件、改环境。启动后检查是否显示「无卡运行」。 |
 | ▶ 开机 / ■ 关机 | 启动或关闭同一行的实例。关机前保存任务，并核对自动开机开关。 |
-| 复制 SSH / Jupyter | 复制连接命令或打开 Jupyter。运行中的实例提供连接信息后才会显示。 |
-| 配置免密 | 请核对主机指纹。确认后客户端会将专用公钥写入实例，并验证免密登录。 |
-
-可选的 **设置 → 账号 → 开启联动** 会维护本机 SSH 别名，在 Codex 的 `AGENTS.md` 和 Claude Code 的 `CLAUDE.md` 中更新实例状态。请先确认需要此功能再开启。
+| Jupyter | 在浏览器中打开运行中实例的 Jupyter 页面。实例提供访问地址后才会显示。 |
 
 ### 3. 订阅空卡、克隆与创建
 
@@ -206,6 +203,44 @@
 
 ![Windows 账单页面的消费汇总、账户余额和每日消费](docs/images/win-billing.png)
 
+## 源码与构建
+
+[macOS 源码](macos/) · [Windows 源码](windows/) · [下载主分支源码 ZIP](https://github.com/zhuhaoxiang1/AutoDL-Monitor/archive/refs/heads/main.zip) · [MIT 许可证](LICENSE)
+
+从 v1.5.1 起，两个客户端的源码、图标、测试和构建脚本都在本仓库中。此前版本的 GitHub 源码快照仅含图文指南。以下命令从仓库根目录开始运行。
+
+### macOS
+
+在装有 Xcode 命令行工具和 macOS 15 或更新版 SDK 的 Mac 上构建。使用 Swift、SwiftUI 和 AppKit，脚本会合并 Apple 芯片与 Intel 两个架构并进行本地签名。
+
+```sh
+zsh macos/scripts/test-accounts.sh
+zsh macos/scripts/test-region-alerts.sh
+zsh macos/scripts/test-sub-account.sh
+zsh macos/scripts/test-monitor.sh
+zsh macos/scripts/build-app.sh
+open -n dist/AutoDL监控器.app --args --demo
+```
+
+### Windows
+
+使用 Node.js 22.22 和 npm 10 验证构建。首次安装需要下载 Electron 及构建工具。以下命令在 `windows` 目录内安装锁定的依赖、运行测试并生成 x64 安装程序。
+
+```sh
+cd windows
+npm ci
+npm test
+npm run dist
+```
+
+安装包和解压版位于 `windows/release/`。在有图形界面的开发机上，可以进入 `windows` 目录运行 `npm run demo`，用示例数据预览界面。
+
+### 隐私与贡献
+
+两个客户端都可用演示模式查看界面。测试使用模拟数据，无需真实 AutoDL 账号。提交改动前请检查暂存区，不要提交登录凭证、账号配置、抓包文件或个人实例截图。旧版留下的本地配置和云端授权不会随升级自动删除。
+
+项目代码采用 [MIT 许可证](LICENSE)。第三方依赖各自适用其原有许可证。
+
 <a id="faq"></a>
 
 ## 常见问题
@@ -224,7 +259,7 @@ Mac 选 DMG，Windows 选 EXE。Windows 免安装版要解压整个 ZIP，不能
 
 **遇到问题怎么反馈？**
 
-在 [Issues](https://github.com/zhuhaoxiang1/AutoDL-Monitor/issues) 写明系统、客户端版本、操作步骤和报错。公开截图前请遮挡账号、Token、SSH 地址、实例标识和账单等私人信息。
+在 [Issues](https://github.com/zhuhaoxiang1/AutoDL-Monitor/issues) 写明系统、客户端版本、操作步骤和报错。公开截图前请遮挡账号、Token、连接地址、实例标识和账单等私人信息。
 
 [回到下载区](#下载与安装) · [Mac 指南](#mac-guide) · [Windows 指南](#win-guide)
 

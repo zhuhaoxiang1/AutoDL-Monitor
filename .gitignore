@@ -1,0 +1,45 @@
+# Generated files
+.DS_Store
+._*
+.build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+dist/
+node_modules/
+release/
+*.app/
+*.dmg
+*.exe
+*.zip
+*.asar
+*.log
+coverage/
+
+# Local profiles, credentials and signing files
+.env
+.env.*
+.npmrc
+.ssh/
+*.token
+*.pem
+*.key
+*.p12
+*.pfx
+*.mobileprovision
+*.keychain*
+id_rsa*
+id_ed25519*
+*.sqlite*
+*.db
+*.db-*
+config.json
+profiles.json
+*.json.tmp
+userData/
+Local Storage/
+Cookies*
+*.har
+*.session
+.vscode/
+.idea/

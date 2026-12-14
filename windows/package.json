@@ -1,0 +1,70 @@
+{
+  "name": "hunao-autodl",
+  "productName": "AutoDL监控器",
+  "version": "1.5.1",
+  "description": "AutoDL 实例监控与自动开机工具（Windows）",
+  "author": "zhuhaoxiang1",
+  "license": "MIT",
+  "private": true,
+  "homepage": "https://github.com/zhuhaoxiang1/AutoDL-Monitor",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zhuhaoxiang1/AutoDL-Monitor.git"
+  },
+  "main": "src/main/main.js",
+  "scripts": {
+    "start": "electron .",
+    "demo": "electron . --demo",
+    "test": "node --test test/*.test.js",
+    "pack": "electron-builder --dir --publish never",
+    "dist": "electron-builder --win nsis --x64 --publish never"
+  },
+  "devDependencies": {
+    "electron": "44.9.1",
+    "electron-builder": "26.15.3"
+  },
+  "build": {
+    "appId": "com.hunao.autodl",
+    "productName": "AutoDL监控器",
+    "asar": true,
+    "npmRebuild": false,
+    "directories": {
+      "output": "release",
+      "buildResources": "build"
+    },
+    "files": [
+      "src/**/*",
+      "!node_modules/**/{test,tests,examples,benchmark,bench}/**/*",
+      "assets/**/*",
+      "build/icon.png",
+      "build/icon.ico",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.ico",
+      "artifactName": "AutoDL-Monitor-${version}-win-${arch}.${ext}",
+      "requestedExecutionLevel": "asInvoker"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowElevation": true,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "AutoDL监控器",
+      "installerIcon": "build/icon.ico",
+      "uninstallerIcon": "build/icon.ico",
+      "runAfterFinish": true,
+      "deleteAppDataOnUninstall": false
+    }
+  }
+}
